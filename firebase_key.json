@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "smart-attendance-a2f4d",
+  "private_key_id": "7facba11041e79faecacd2068a397d2f896f4a10",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDDQ9o7YfBC285l\nxqBQyC9fmt0m1KrWFOypkscqLg8MlQWvNmHNhBiJi0q0Jqz8RW7kXyMetrwFYXhu\nftuQveh2LtQJa1Xv3Q5srgXOPO+hJV3AyRYUOK3OR8zM2w5J7o35r09q+s1/NUgA\n5TOEpVukkxXmzqc8wE5etJsGrkeQx//kfQogjAoguu48z49fYX7HdBAOPK03I5WW\nfKTRPHP3oovVbdg4EOWo6vvPZvCNs9iyw4Z800taKaNIeQdl2h8KWrJEtJfA850N\n00X2PEMjkZM/m4+VkU9K56lsZTybUyiLwo1+YwVrnTrWjyqtnJ6IIyxarfdinqJ+\nPBKuxrGhAgMBAAECggEAFQXpKRuSUqB3yF1qRUhIUXLK/LNI8WOvV1KGPvRWinRA\n+GxSe14NhkGI+Xxwg3i2R8A2d8gU1j94R+1AloTb0l2YVqtHxVt3ghv6ZAoLgr4T\nKf58chDoJZ11X1j2YN9eSdOmKU53cYq7Bd2nflCPXVi4svDs8I2D4o5vYnjBG8U8\nkfwH+dGNctlNwUgmCSp79ykEK4HGd596TkheXjs6YldybKvCa7PRPPncZSTw/cPJ\n6XhXd+jTm3FmSe6XTDIIR9ZzUtby+5VNt/0kHtQZUMkz/3PA5TLjsGzJOopaGqUq\na6WArGmRgbz6ptl6qrfg4U1tlubazQU4hvw5zQUjAQKBgQDibkrlnQhTpwSN2y55\nu8aOgGmAklEVbswrBCbPlGvUKT/6VspBwNXToQ5t/e3Hk2BV40zyMGhwojA24h78\n11xWYxXVA9MrdoJAQsqP847uH6nhElOT5qnRcRUS/IZE+oKrECz8RZ6pSZayIYMu\nvMyqnw9vYN2n161p3c7OouRAhQKBgQDcw6uvnwhiJLbvYWpAjF3MzrJ+fEj7SZO3\n2/YsEqu9f/OFJ6FMeL70ZX/qJ1awIsmnezWHhLcP+DpgYPM/kjdhjAgWYsHdZWz2\nJJ4KVDqtp4OtOAeJAAlrJ5ebZUrFhiNRVdrHuBruAicsRNxUBjLMGnsbcKedMGI3\nmnMK0nQlbQKBgGOn/zbHwl5u58Y3bWEOj/kv8z8vJpi0Rw+3qA08Wajq7smTYTlH\nUdTu0Zb/Z6Oq7X9fpwIA5DaOa4H8S38kmfM7cORr5oj+g50cyGJK4+FR9kak9jvm\nDV+s0YWltsKtLs1zNRli2s3PIZAMx9vOJJYDo5t1mpjAiAZMJTU05BixAoGABO2d\nTItZTY+SQd/D1nMLuQG4PFib7HglAwq3AR7dlJphnkxXLnTXlm8ZnumH5uCv7bwz\nYrYUvBeHfhVL+NRTxiqxF4bW2xFjkE8a9BITSUMfDmPczzMgArNckAx/0c7/xNYM\nzz6N41hK9ZMH9Bw7UBEbRG6MX1bwKluZS9mM3DUCgYBvIqakO6v2cfWPhSrQlxzP\nUnmsshLWqKXNUdyCP3U/OoBUVyjajqNADbPK5pyGDOF3O4u6tMtrxqulEe9RH7GW\noH2LSyJKbXftHJm4F3/3DWyx/b1POM86UPZxxTj/YbwbubL2696MET1WvyUIwhwn\nICD5QR8SkwzzXMfVKg3UUA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@smart-attendance-a2f4d.iam.gserviceaccount.com",
+  "client_id": "106574424745741563387",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40smart-attendance-a2f4d.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
